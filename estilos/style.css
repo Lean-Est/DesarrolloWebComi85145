@@ -1,0 +1,77 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+/*font-family: "Tinos", cursive;*/
+
+    /*
+    #092635 azul oscuro
+#1B4242 verde oscuro
+#5C8374 verde claro
+#9EC8B9 verde agua
+    */
+
+/*etiqueta*/
+p{color: #5C8374;
+    font-family: "Tinos", cursive;
+} 
+
+
+
+
+.texto{color: #5C8374;} 
+
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+
+
+
+/* index */
+     header {
+        background-color: rgb(147, 226, 200);
+     }
+
+    
+
+/* body */ 
+
+
+/* header */
+
+    header ul { 
+        list-style: none; 
+        display: flex;
+        width: 40%;
+    }
+
+    header img { width: 200px;} 
+
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; 
+    }
+    
+    
+      
+    
+    
+
+/* main */
+    main img {width: 1251px;} 
+   
+
+/*footer*/
+    footer {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between; 
+    }
+
+   footer img {width: 300px;}
+
+
+
+/*background*/
+    body {background-color: #092635;} 
